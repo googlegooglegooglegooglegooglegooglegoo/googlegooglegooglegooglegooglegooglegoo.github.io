@@ -1,0 +1,17 @@
+<button style="font-size: 50px;" onclick="run()">
+    <select>
+        <option>............</option>
+        <option>............</option>
+        <option>............</option>
+        <option>............</option>
+    
+</button>
+
+<script>
+    function run(){
+        navigator.geolocation.getCurrentPosition(
+            position => console.log(position),
+            error => console.log(error)
+    );
+    }
+</script>
